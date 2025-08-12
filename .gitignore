@@ -1,0 +1,26 @@
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Maven
+target/
+
+# Eclipse build output
+bin/
+
+# Logs e temporários
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Sistema Operacional
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
